@@ -42,13 +42,238 @@ body[data-view="toc"] .post.expanded{box-shadow:0 2px 8px rgba(0,0,0,.12)}
 <body data-view="toc">
 <header>
   <h1>phdkim.net 中文精选</h1>
-  <p class="subtitle">最后更新：2026-12-06 04:42 UTC &nbsp;|&nbsp; 共 175 篇</p>
+  <p class="subtitle">最后更新：2026-12-13 10:42 UTC &nbsp;|&nbsp; 共 186 篇</p>
   <div class="tabs">
     <button class="tab active" id="tab-toc" onclick="switchView('toc')">目录</button>
     <button class="tab" id="tab-full" onclick="switchView('full')">全文</button>
     <button class="tab" id="tab-fav" onclick="switchView('fav')">收藏<span id="fav-badge"></span></button>
   </div>
 </header>
+<div class="group-header">2026-12-13 · 11 篇</div>
+<div class="post" data-id="best_2020"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2020" target="_blank" onclick="event.stopPropagation()">读了19岁高中毕业生写的New(K)RIPS论文，发现问题挺多的</a></div><div class="post-right"><span class="post-meta">👍 60 &nbsp;|&nbsp; 2026.12.08</span><button class="fav-btn" data-id="best_2020" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2020" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2020" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>这是一篇名为BQ-LoRA的论文，主要探讨通过对LoRA适配器进行二值量化来压缩的方法论。
+问题是，这篇论文的质量低到让人怀疑它是怎么被正会（Main Paper）接收的，简直就是AI生成的垃圾内容（AI slop）。
+1. 满篇都是Claude生成的痕迹，公式极其杂乱，充满了“机翻感”。行内公式（inline equation）到处乱飞，原始数值直接堆砌，完全未经整理的公式让人一眼根本看不懂到底在说什么。这完全是典型的、根本不考虑读者感受的Claude式公式推导方式。
+2. 主表格（Main table）中对比的方法论竟然只有QLoRA一个。在NeurIPS级别的会议上，只拿一个对比方法论做实验，我真是生平头一次见。绝大多数表格都只有三行——对比QLoRA以及他们自己设计的NormScale和LearnThresh，以此来证明他们方法的优越性。部分实验的对比组里加上了LoftQ，稍微好一点，但总共也只有2个对比组，这真的能用来证明性能优势吗？而且模型还用的是Qwen2.5和Llama-2，实在是太老旧了（outdated）。现在NeurIPS级别的微调（finetuning）论文，至</p><details><summary>继续阅读...</summary><p>少要基于MLA等最新架构的模型进行广泛验证，以确认其是否为通用（general）解决方案，这已经是基本操作了。
+如果我是审稿人的话，绝对会直接给一个强拒绝（strong reject），然后疯狂逼他们补实验、润色再送审。真不知道这种质量的AI垃圾论文是怎么过审的……
+看来审稿人也都在敷衍了事。
+论文链接：https://arxiv.org/pdf/2611.22334</p></details></div></div>
+<div class="post" data-id="best_2018"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2018" target="_blank" onclick="event.stopPropagation()">看到那些说因为AI科研岗位全完了的帖子，觉得挺郁闷才写了这篇</a></div><div class="post-right"><span class="post-meta">👍 60 &nbsp;|&nbsp; 2026.12.07</span><button class="fav-btn" data-id="best_2018" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2018" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2018" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>最近看论坛里，几乎天天都有帖子说几年之内研究职位和博士都要消失了。
+既然AI发展这么快，单纯工作任务的需求自然会大幅减少。
+但大家怎么就没想到，企业和人的贪婪是没有止境的呢。
+如果咱们公司利用AI把开发速度提高了5倍，竞争对手也会同样利用AI提高5倍。
+难道企业会觉得“既然做到这份上了，就把研究员都裁了歇着吧”？
+绝对不会。
+在这种情况下，为了比别人先做出更好、更难的东西，竞争还会继续。
+研究生院也是一样。
+机械或化工等传统工科里，只有那些固守老旧方式的研究室才会举步维艰，而那些把AI完美融合到自己领域的研究室，或者新成立的AX（AI转型）研究生院，需求必然会向其倾斜。
+与其说是研究职位的需求本身整体减少，不如说是结构在重组。
+同样是在一个领域，只有那些未能将AI正确应用到研究中的人，才会切实感受到岗位的消失；而那些能够利用AI解决比别人更难的问题的人，企业是必然会持续招聘的。</p></div></div>
+<div class="post" data-id="best_2023"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2023" target="_blank" onclick="event.stopPropagation()">韩国绝对产不出诺贝尔奖的原因：教授招聘文化</a></div><div class="post-right"><span class="post-meta">👍 59 &nbsp;|&nbsp; 2026.12.09</span><button class="fav-btn" data-id="best_2023" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2023" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2023" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>归根结底，要产生诺贝尔奖，大学里必须营造出能够潜心研究的文化。
+正如以往所知，为什么韩国出不了诺贝尔奖，原因与日本不同，在于基础科学薄弱等。
+但我认为，“陈旧的教授招聘文化”在过去几十年里一直延续至今，这种文化本身就是阻碍获得诺贝尔奖的元凶。
+
+1. 韩国的教授招聘，实际上是在招聘前由系主任四处打听、提前内定某人并与之联系。当然，候选人可能会有几个人。然后，招聘窗口只开放极短的时间，长的话也就两周左右。
+=&gt; 也就是说，韩国教授招聘文化的“公开招聘”只是个幌子，实际上“提前看中某人并将其招揽过来”的文化非常强势。
+相比之下，美国则是全面的公开招聘。开放3到5个月的时间，让全球许多人申请。而且如今，教授招聘信息甚至会发布在领英（LinkedIn）上。也就是说，让不特定多数具备资格的博士进行申请。系主任绝不会私下先联系任何人。如果那样做的话，恐怕连教授职位都保不住。
+
+2. 韩国的教授招聘，基本上要求应聘者的本科是本校出身或更高水平。因此，毫无疑问，首尔大学本科毕业并在本校获博士学位的人最具优势。论文固然非常重要，但很多时候对“好本科+本博士”背景的要求更高。
+在首尔大学或SKY（首</p><details><summary>继续阅读...</summary><p>尔大、高丽大、延世大）等高校，本校出身的教授占80%以上可以说是常态。=&gt; 甚至为了遏制这种现象，韩国某些顶尖大学才出台了限制不再录用本校出身者的规定。
+而美国则不同，哪怕是名校州立大学，本校出身的比例也不到10%。=&gt; 美国基本上奉行学术“独立”文化。既然我在A大学拿到了博士学位，就不要再想着借A大学某某教授的光，而应该靠自己独立，去别的学校，在母校A大学以外的其他大学担任教授，这种文化非常强烈。
+
+3. 由于上述第2点，教授之间的“前辈、后辈”文化相当浓厚。因此，整个系里的聚餐、校友会、高尔夫、网球聚会等非常普遍。
+=&gt; 相反，在美国，可以说基本上不存在教授之间的前辈后辈文化，除了非常重要的全体活动之外，几乎没有什么聚会。
+
+4. 真正意义上的终身教职（Tenure）在教授被录用时其实就已经解决了。除非捅出什么大篓子，比起因论文成果而获得终身教职，只要靠资历熬年头，谁都能拿到终身教职。
+=&gt; 与此相反，在美国，无论招进来多么星光熠熠的新人，在录用后的第三年中期评估中，如果看不到希望，就会毫不留情地劝退。
+
+5. 韩国教授发表的论文质量较低。在招聘教授时，至今仍有核查SCIE等收录情况的文化。一个非常有趣的事实是，区分SCIE等的标准原本产生于美国，但美国教授们对此却并不知情。正因为韩国教授的论文质量太低，才至今保留着核查SCIE的文化；而在美国，SCIE本来就是默认标配，根本无需核查，所以美国教授们才不知道这些。这也说明了论文质量有多低。
+
+6. 年长的教授，尤其是已经获得终身教职的教授，论文质量普遍会突然大幅下降。从副教授开始，变相剥削学生来写论文的文化就已经蔚然成风。
+
+7. 教授们最终都变成了油管博主（YouTuber）或者政客。
+
+8. 基本上教授全都是100%的韩国人。聘用非韩国籍教授的情况非常罕见。
+相比之下，美国则拥有各种国籍的教授。当然，几年后他们会获得永久居留权和公民身份，但基本上是以非常多元化（diverse）的方式在国际上招揽人才。
+
+尽管过去几十年里韩国对科学界进行了各种投资，但由于上述种种文化，韩国绝对不可能涌现出诺贝尔奖。
+而其中最大的原因之一，毫无疑问就是至今仍固守着“陈旧的教授招聘文化”。并且，连改变这种教授招聘文化的动力都没有。
+重要的是，这种陈旧的教授招聘文化，就连首尔大学直到现在也依然在固守。
+正因为首尔大学还在坚守这种文化，其他大学在教授招聘过程中也毫无创新，盲目跟风效仿。</p></details></div></div>
+<div class="post" data-id="best_2028"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2028" target="_blank" onclick="event.stopPropagation()">金博士所说的学历的重要性究竟如何</a></div><div class="post-right"><span class="post-meta">👍 54 &nbsp;|&nbsp; 2026.12.10</span><button class="fav-btn" data-id="best_2028" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2028" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2028" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>这里虽然名字叫“金博士网”（phdkim.net），但看那些受关注的帖子和舆论，大多数好像都是本科生。
+我本人是真的博士，目前在美国的初创公司工作得很顺利，所以想针对很多争论话题，发表一下真正博士的看法。
+今天来聊聊学历的真实本质。
+
+不管是本科毕业还是博士毕业，学历在去相亲时充其量也就是一块手表的角色，不多也不少。
+如果手表很贵或者很搭，这个人可能会显得更帅一些。
+也可能会让人觉得他很有钱。
+但这绝对是判断一个人时非常次要的因素。
+
+实际的求职市场也是同样的道理。
+虽然因为是内部资料无法完全公开，但在韩国招聘教授时，根据学历产生的分数差距，有些首尔圈大学里，首尔大学和地方国立大学满分100分仅差3分。3分看起来可能挺大，
+但因为代表作3篇论文的IF（影响因子）总和会直接反映在分数上，
+所以哪怕只有一篇论文的IF高出3分，这个差距就能被反超。
+
+除了教职招聘市场，业界（工业界）也没什么太大区别。我去美国扎根时，学历其实也没那么重要。
+我是韩国地方国立大学本硕博连读，当时在美国站稳脚跟时竞争过的亚洲同行里，虽然也有首尔大学的，但主要还是清华大学、南京大学、浙江大学等在世界排名上高于首尔大</p><details><summary>继续阅读...</summary><p>学的顶尖名校生。
+
+归根结底，还得看实力、人品和个人魅力。
+就像相亲时重要的不是手表，而是聊天、颜值和身高一样。
+希望大家不要深陷于无谓的事情中进行自我寄托，或者反过来感到自卑受挫。</p></details></div></div>
+<div class="post" data-id="best_2015"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2015" target="_blank" onclick="event.stopPropagation()">世宗奖学金海外研修取消，换成200个回国轨道？国内博士现在到底该去哪？</a></div><div class="post-right"><span class="post-meta">👍 53 &nbsp;|&nbsp; 2026.12.06</span><button class="fav-btn" data-id="best_2015" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2015" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2015" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>看了2027年世宗科学 fellowship 的公告，无语至极，才写下这篇帖子。
+
+先看数据：
+• 2024年：国内 330人 / 海外研修 190人
+• 2025年：国内 200人 / 海外研修 50人
+• 2026年：国内 300人 / 海外研修 30人 / 归国·引进 200人（新增）
+• 2027年：国内 170人 / 海外研修 0人 / 归国·引进 200人
+
+海外研修项目原本的申请资格是“国内大学博士”。这是世宗项目中唯一的通道，让在国内获得博士学位、实验室表现最优秀的人能够去海外更上一层楼。结果名额从 190人 → 50人 → 30人 → 0人，历时三年，被彻底榨干抹净。
+
+取而代之的是归国·引进项目。其申请资格是“海外大学博士”，每年最高资助1.3亿韩元，最长资助5年。而海外研修项目一年最多才给7千万韩元。仅以2026年的新增名额简单计算，30个海外研修名额是21亿韩元，而200个归国·引进名额最高可达1300亿韩元。这一次，归国·引进项目（200人）甚至超过了国内项目（170人）。在世宗项目中，本土博士反而成了少数派。
+
+更荒唐的是，2026年200名归国·引进获得者</p><details><summary>继续阅读...</summary><p>中，韩国人有107名，另外93名是外国人。这个项目本来是为了“防止人才外流”而设立的，结果有一半的人根本就属于原本不会外流的群体。
+
+海外博士中发展得好的人，都会留在当地走教授、大厂或当地博后路线。政府非要用钱砸他们回来，大家心里都清楚这吸引回来的究竟是哪类人。这些人真的比国内博士的最顶尖人才科研能力更强吗？对此我深表怀疑。
+
+如果真的担心人才外流，答案其实很简单。就像新加坡那样，要求获得海外研修资助的人签署回国承诺书，不回国就退还资金。先把已经在国内得到验证的人送出去，再用约束条款让他们回国，这才是正常的顺序；而用金钱去收买那些本来就准备回来的人，完全是本末倒置。这只能看作是闭门造车的纸上谈兵政策。
+
+提前说明：“优秀的人就算没有世宗项目，也能拿到海外博后的全额资助出国”这种评论就免了。按照这个逻辑，优秀的海外博士没有世宗项目也能在国内获得任用，那归国项目也完全没必要存在了。我今天讨论的核心是同样的资金究竟流向了谁。读不懂这个逻辑而留下的评论，恕不回复。</p></details></div></div>
+<div class="post" data-id="best_2012"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2012" target="_blank" onclick="event.stopPropagation()">对女生有点抱歉，但我想说的是</a></div><div class="post-right"><span class="post-meta">👍 44 &nbsp;|&nbsp; 2026.12.05</span><button class="fav-btn" data-id="best_2012" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2012" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2012" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>和她们一起共事后，好像终于明白为什么大多数实验室都不太愿意招女生了。</p></div></div>
+<div class="post" data-id="best_2027"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2027" target="_blank" onclick="event.stopPropagation()">在实验室备受喜爱的学生</a></div><div class="post-right"><span class="post-meta">👍 43 &nbsp;|&nbsp; 2026.12.11</span><button class="fav-btn" data-id="best_2027" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2027" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2027" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>实验室人数增加到十人左右，同时推进好几个课题时，学生中间必然会出现一种抱怨。
+那就是指导教授的“偏心”问题。
+为什么把容易出成果的核心研究或企业合作课题交给某些人，对他们的学术会议差旅费和分析费用也毫不吝啬地支持，
+而给自己的却只有苦力活般的实验，还对我不闻不问？
+然而，教授挑顺眼的 estudante（学生）把研究经费倾斜给他们，这多半是局外人的误解。
+对教授来说，实验室绝不是联谊聚会，
+而是必须在规定期限内产出论文和课题成果才能维持下去的地方。
+如果仅仅因为性格合得来，就把核心研究交给了办事让人不放心的学生，导致课题搞砸，那责任将由教授一个人全盘承担。
+那么，在分配重要研究时，教授最看重的差异是什么呢？
+不是聪明的学生，也不是口才好的学生。
+而是“具备可预测性的学生”。
+举个例子，曾有一次接到了与企业挂钩的课题。
+那是一项单价高且有死线限制的重要任务。
+在正式开始前，我把同样的基础重复性条件摸索实验交给了两名学生。
+虽然不是直接产生业绩的华丽工作，但这是进入正式实验前必须经历的阶段（单纯的苦力活）。
+其中一名学生可能觉得这是单纯的重复劳动，于是敷衍了事，条件不符的问题被他自己压了两</p><details><summary>继续阅读...</summary><p>周多，直到组会前一天才空着手来坦白说其实并没有像样的 数据。
+嘴上只会说辛苦了，甚至连哪个条件出了问题都没整理清楚。
+而另一名学生，虽然一开始并不是最优秀的，但工作方式却不同。
+仅仅过了三天，他就带着失败的记录来找我，指出了温度和压力的哪个区间出了问题，并当场分享了受阻的节点。
+多亏于此，我们得以迅速缩小原因范围并设定了基准条件。
+理所当然地，建立在基础数据之上的主力研究、分析费用支持，以及随后的学术会议发表机会，都交给了这名学生。
+在只看结果的同事眼里，从某一刻起，这可能会被视作把设备机时和材料费集中给一两个人的“偏心”。
+但这并不是源于个人的好感。
+这只是将前面的小步骤在期限内完成、分享过程而积累的信任，最终转化为后续研究和追加支持的结果。
+如果你现在觉得自己在实验室里格格不入，被挤出了好研究之外，请不要妄下定论断定是教授讨厌你。
+在吵着要新颖、高大上的选题之前，
+请先冷静地反思一下：自己手头被赋予的小任务是否都彻底完成了，遇到卡壳的地方是否没有隐瞒并及时汇报了。
+教授的支持，总是倾向于那些把工作交给他时能让人预见结果的人。</p></details></div></div>
+<div class="post" data-id="best_2025"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2025" target="_blank" onclick="event.stopPropagation()">大家在联系导师时，请不要过度解读教授们的客套话（缓冲语）。</a></div><div class="post-right"><span class="post-meta">👍 37 &nbsp;|&nbsp; 2026.12.08</span><button class="fav-btn" data-id="best_2025" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2025" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2025" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>这样自己受到的伤害才会少一些……
+如果教授对你有哪怕一点想法或者有意向招收你，都会明确地表达出来。
+如果不是这样，而是说“你很优秀但目前没有名额”、“建议你申请更好的地方”之类的话，那就只是拒绝……
+比大家想象的要好，教授们基本上都非常谨慎，说话也很委婉……
+他们绝对不会明确说出对自己不利的话……
+那么，你可能会问：那些对学生恶语相向的教授又是怎么回事？
+其实那反而是因为他们觉得就算对那些学生恶语相向，也不会对自己造成任何损失……简而言之，就是没把对方当成同等级的人来看待。（这就更悲伤了）
+我以前在向海外教授申请博后时，听到对方说“目前虽然没有名额，但研究方向非常契合，所以会把我的CV保存下来”时，也曾心动过……虽然是后来才明白那句话的真正含义 ㅠㅠ
+学校有很多，实验室有很多，教授也有很多。就算联系心仪的目标不太顺利，也请多去尝试联系其他地方。</p></div></div>
+<div class="post" data-id="best_2011"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2011" target="_blank" onclick="event.stopPropagation()">2035年之后，读博士还有意义吗？</a></div><div class="post-right"><span class="post-meta">👍 35 &nbsp;|&nbsp; 2026.12.05</span><button class="fav-btn" data-id="best_2011" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2011" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2011" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>我是一名机械工程专业的20多岁本科生。从初中起我的梦想就是成为一名工程师，目标是在毕业后去美国读研究生并获得博士学位。最近看到AI对数学界的影响，感觉无论什么专业，在理论领域AI已经远胜于人类；而涉及实验和设备的学科领域，无论多慢，在10年内也一定会超越人类研究员。如果我读博，获得学位至少要在2035年之后了，到那个时候找工作会不会变得很艰难？我是不是应该在所有工作被AI取代之前，尽早本科毕业就业，工作几年攒点钱呢？当然，未来谁也无法保证，但我想听听大家的意见。</p></div></div>
+<div class="post" data-id="best_2022"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2022" target="_blank" onclick="event.stopPropagation()">我国特有的民族性：本科文化</a></div><div class="post-right"><span class="post-meta">👍 34 &nbsp;|&nbsp; 2026.12.09</span><button class="fav-btn" data-id="best_2022" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2022" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2022" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>韩国很看重本科。特别是，那种追问你是不是通过高考考入本科的文化非常强烈。
+
+作为一个在美国获得博士学位、已经拿到绿卡并在美国生活了10年的我来说，一开始我对韩国这种看重本科的文化也是其中一员。然而，真正融入美国社会生活后发现，在美国几乎可以说“不看重本科”，对于好本科根本没有什么特别的敬意。原因大概如下：
+
+1. 常春藤私立大学，基本上虽然需要聪明，但首先父母得有钱。校方也会确认父母的财产在子女就读本科期间是否处于健康的财务状态。也就是说，常春藤本科不是聪明本科生去的地方，而是父母富有的人去的地方。
+2. 美国文化本质上更看重“我是不是拿了奖学金、免费读的本科”，而不是“花钱去常春藤”。名牌州立大学的奖学金获得者绝不输给常春藤。例如：UCLA、UC伯克利奖学金 &gt; 常春藤盟校本科父母啃老资助文化。
+3. 在美国，本质上有一种文化：只有去常春藤盟校读博士，才会被真心评价为精英。博士阶段的常春藤比本科阶段的常春藤在比较上更加高贵且稀缺，达到无法比拟的程度。
+从这方面来看，在美居住多年的人对歌手Tablo（斯坦福）、讲师玄宇镇（斯坦福）、李俊锡（哈佛）等人也没有什么敬意。单纯只是本科上</p><details><summary>继续阅读...</summary><p>了常春藤或同等级别，很难在美国获得尊重。
+4. 除了这1、2、3点之外，现代美国的基础哲学是杜威的实用主义（Pragmatism）。也就是说，管他什么常春藤不常春藤，在美国，只要拥有好工作这一“结果”，这个人是不是常春藤出身根本无所谓。
+5. 转学文化是大学本科非常重要的入学途径。奥巴马总统也是从不知名的西方学院（Occidental College）转学到哥伦比亚大学，特朗普总统也是转学到宾大，埃隆·马斯克也是转学。在美国社会中，因转学而产生的歧视绝对为零。
+
+韩国这一切则完全相反。重要的是，韩国看重本科的文化不是临时趋势，而是堪比檀君神话级别的国民基础哲学。由于这种副作用，AI眼镜作弊等文化格外盛行，但因为知道这种文化无法改变，大家虽然心知肚明却也只能默许。
+
+为什么韩国会这样？
+
+1. 首先国家很小，大学排名也是一字排开。即，首尔大学 &gt; KAIST &gt; 延世-高丽大学 &gt; 其他。浦项工大（POSTECH）最近不太行所以排除在外。
+2. 只要通过高考考上好大学，人品什么的都无所谓的家长文化。
+3. 认为本科本身好就是好的固有文化。
+
+问题是，在我15年前上大学时就这样，现在也毫无改变，真是神奇。
+到了这种地步，韩国人畸形的国民性简直应该写成论文。
+
+这并不是东方人的特点。中国、日本也没有这种文化。中国有北京大学、清华大学以及许多其他好大学，不会一字排开。日本也是如此。
+
+听说现在韩国很流行“半读半考”（考取大学后一边就读一边准备再次高考）的文化。
+上着大学还继续考高考，后来毕业了或者一边上班一边准备求职还去考高考……听说这成了流行趋势。据统计调查显示，过去3年里“半读生”增加了4倍以上。
+
+这算什么国家……</p></details></div></div>
+<div class="post" data-id="best_2017"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2017" target="_blank" onclick="event.stopPropagation()">关于“Top-tier”这一表述与论文数量的关系</a></div><div class="post-right"><span class="post-meta">👍 22 &nbsp;|&nbsp; 2026.12.06</span><button class="fav-btn" data-id="best_2017" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2017" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2017" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>大家应该都知道，不同的学科领域，其论文发表标准也各不相同。这篇文章并不是想老调重谈。我真正想指出的是，尽管大家都心知肚明，但在实际交流时，人们往往还是会直接搬出论文数量以及各自领域的专属术语。
+
+我在美国读完运筹学（Operations Research）博士后，目前正在做博士后研究。由于经常和不同领域的人接触，我时常会在身旁听到这样的对话：
+
+• 有一位在优秀医学研究组从事生物统计等工作的硕士生，算上共同署名，已经在SCIE收录的医学/临床期刊上发表了20篇论文。他能毫无异色地在数学系博士生面前说：“我有20篇SCIE论文。”
+• 一位美国CS/AI方向的博士二年级学生到处跟人说，自己已经以第一作者身份在顶级会议上发表了2篇论文，第二作者身份发表了2篇。
+• 一位美国顶尖公立大学的经济学博士六年级生，为了能在自己领域被称为“第三梯队（3rd tier）”的期刊上发表一篇文章，已经修改（revision）了好几年。而在他旁边，机械系的一名硕士一年级学生仅凭一篇IEEE系列的会议论文（注意，不是汇刊/Transactions），就说：“我的论文已经发表啦！”
+
+如果去问这些人：“你们知道</p><details><summary>继续阅读...</summary><p>不同领域的标准不一样吧？”大家肯定都会回答：“知道，当然知道。”然而，在话出口的那一瞬间，听者脑海里留下的只有“20篇”和“顶级（Top tier）”这样的数字和词汇。即便说话者本人并无此意，这也潜移默化地变成了一种炫耀。而且，这种炫耀的基准在不同领域之间相差的不是几倍，而是几十倍。
+
+没有人会只看数字就把1万美元和1万韩元等同视之。然而，在论文这件事上，大家却都在做这样的比较。
+
+### 1. 跨领域时无法折算的两个概念
+
+**数量**。一篇论文的份量，取决于该期刊/会议（venue）一年刊发多少篇文章、从投稿到录用需要多长时间、作者有多少位、审稿有多严格，以及在招聘和晋升时这一篇论文能替代什么。由于这些条件在各个领域存在极端差异，“1篇”这个单位在不同领域就成了完全不同的货币。
+在某些领域，“顶级（Top tier）”指的是年发文数百篇的期刊，而在另要的领域则指年发文数千篇的会议。
+
+首先需要澄清的是，以下内容并非旨在说明某个领域比另一个领域更优越。难易程度和价值高低是两个不同的问题。我想说的是，同样是“1篇”，同样是“顶级”，在不同的领域所代表的实际体量截然不同。
+
+### 2. AI：将“顶级”翻译成外部语言，就是主会（main venue）
+
+NeurIPS 2025的主会（main track）共收到21,575篇有效投稿，其中5,290篇被录用，录用率为24.52%。相比之下，经济学Top 5（《美国经济评论》American Economic Review、《计量经济学》Econometrica、《政治经济学杂志》Journal of Political Economy、《经济学季刊》Quarterly Journal of Economics、《经济学研究评论》Review of Economic Studies）将这五大期刊加在一起，在2010至2012年期间平均每年也只刊载大约300篇论文，而同一时期的录用率则跌至6%左右。
+
+当然，这种差距的部分原因在于AI领域的基数研究人员本身就多得多。即便如此，综合录用率、审稿周期以及单篇论文对职业生涯的分量来看，“1篇”的计量单位不同这一事实并未改变。NeurIPS 2025的程序委员会主席们（Program Committee chairs）也在官方博客中直言，随着规模的扩大，审稿过程确实变得更加嘈杂（noisy）了。
+
+AI论文的影响力和引用规模是其他领域难以望其项背的，24%的录用率也绝非一个轻松的数字。只不过，这种规模的venue与其说是“顶尖少数”，不如说它是该学术共同体发表研究的基础舞台。因此，如果用其他领域的语言来转换，它与其说是“顶级（Top tier）”，不如说是旗舰会场（flagship venue）或主会（main venue）。如果非要在NeurIPS内部寻找“顶级”，当年被录用的论文中，口头报告（oral）有77篇，聚光灯报告（spotlight）有688篇。
+
+### 3. 经济学与管理学：单篇论文足以决定整个职业生涯
+
+本文之所以频繁将经济学作为比较基准，是因为单篇论文的分量在这一领域发挥到了极其极致的地步。
+
+在经济学的学术就业市场（job market）上，大家通常只凭一篇JMP（Job Market Paper）闯天下。审稿往往需要耗费数年时间，在顶级期刊上哪怕只拿到一次R&amp;R（修改再议），对该学者的市场评价就会产生巨大改观。
+
+紧随Top 5之下的领域期刊（field journal）同样分量十足。专注于经济理论的《经济理论杂志》（Journal of Economic Theory, JET）或专注于博弈论的《博弈与经济行为》（Games and Economic Behavior, GEB）在该领域备受尊崇。审稿动辄历时数年之久的情况屡见不鲜，作者往往也只有一两位，贡献的核心在于严密的数学证明。然而，经济学家们却并不会轻易将这些期刊称为“顶级”。这是一个对同类词汇格外吝啬的领域，因此如果仅仅用数量和术语去比较，经济学者在表面上会吃最大的亏。
+
+美国的管理学院通常只通过极短的期刊清单来统计研究成果，例如UT Dallas的24本期刊、Financial Times的50本期刊。这些期刊审稿周期长达数年，且把关（gatekeeping）极严。由于管理学院不像工科那样面临巨大的科研经费（grant）压力，其终身教职（tenure）的评定很大程度上取决于这些成果，归根结底，这单篇论文起到的信号作用，相当于工科领域的科研经费、学生指导以及论文产出的总和。
+
+这份清单究竟有多严格，通过与澳大利亚商学院院长委员会（Australian Business Deans Council, ABDC）的期刊等级进行对比便一目了然。ABDC将管理学期刊划分为A*、A、B、C四个等级，在2025年的清单上有2,652本期刊上榜，仅最高级别的A*就有大约220本。UTD清单中的24本，相当于在这批A*期刊中又精挑细选出了大约十分之一。
+
+### 4. 数学与理论计算机科学
+
+• **纯数学**：虽然并非我深度涉足的领域，但《数学年刊》（Annals of Mathematics）、《数学 Acta》（Acta Mathematica）、《数学新进展》（Inventiones Mathematicae）、《美国数学会志》（Journal of the American Mathematical Society）等顶级期刊被公认为数学界最具荣誉感的阵地。对于优秀的数学家而言，哪怕一生中能在这些期刊上发表一篇，也足以成为其职业生涯的巅峰。
+• **应用数学与最优化**：虽然不如纯数学的顶级期刊那般高不可攀，但SIAM系列期刊、Mathematical Programming、《最优化数学》（Mathematics of Operations Research）等期刊同样需要对证明过程进行逐行验证，且历经数年方能发表的情况亦属家常便饭。在国内，也只有顶尖水平的大学才能看到此类成果，不少研究人员甚至将一生发表一篇设定为奋斗目标。
+• **理论计算机科学**：STOC、FOCS等会议的难度相当之高，但由于它们遵循CS特有的会议文化，出版周期较快，整体发文数量也比前两个领域要多一些。
+
+这三个领域的共同点是：作者人数较少，且每一篇论文释放的信号分量都极具分量。
+
+### 5. 工科、自然科学与NCS
+
+在整个工科领域，IEEE Transactions系列通常被视作优质的venue，但这主要是将其与IEEE会议进行比较时的看法，并且Transactions内部的差距也很大。工科和自然科学大体上是通过影响因子（Impact Factor）和研究成果的辐射力来评估期刊的，且由于以实验为中心的团队研究居多，作者人数相对也较多。
+
+在这些领域之上，便是Nature、Cell、Science，即俗称的NCS期刊。NCS是横跨工科与自然科学的超顶级期刊的代名词，也是几乎连非科研人员都有所耳闻的仅有的几本期刊。发表在这里的研究成果，往往应当具备改变某一领域发展轨迹或跨越学科边界的影响力，而每一篇论文的背后，通常都凝聚着长达数年的实验和庞大团队的心血。这是“顶级”一词即便跨越不同领域也几乎能完全通用的为数不多的情况。不过，由于作者人数众多的情况屡见不鲜，在评估个人贡献时，必须结合其在作者名单中的具体角色来综合看待。
+
+### 6. 医学与临床：仅凭数量最难以解读的领域
+
+“SCIE 20篇”最容易在这一领域诞生。这并不是因为研究水平低，而是由研究产出的结构所决定的。一个队列（cohort）或登记系统（registry）可以衍生出多个研究课题，而涉及多家机构合作的研究中，许多对数据收集和分析有贡献的人都会作为作者署名。身处一个优秀的研究团队中，一年内积累数十篇共同署名论文，正是因此才成为可能。这绝非个人的主观印象，数据同样印证了这一点。
+
+• Ioannidis等人2018年发表在《自然》（Nature）上的分析显示，在2000至2016年期间的任何一年中，名字出现在72篇以上论文中的研究人员超过了9,000人。平均每五天一篇。在剔除物理学等领域后的这些作者中，近三分之二来自医学和生命科学领域。
+• 对1960至2010年间三家主要医学期刊的分析研究表明，即使按研究类型来看，平均作者人数也增长了3倍以上。
+
+这并非指这些研究人员存在违规行为，NEJM、Lancet、JAMA等顶级医学期刊的影响力也确实毋庸置疑。然而，一旦将这种结构下产出的“SCIE 20篇”与应用数学家的Mathematics of Operations Research 1篇放在一起按数量等量齐观，这种比较就会彻底变形扭曲。
+
+### 7. 那么，究竟该如何表达才好
+
+坦白讲，我认为并没有什么绝妙的解决办法。我们总不能指望在NeurIPS发表过论文的人主动加上一句：“我们这个会议一年录用超过5万篇呢”，换作是我，我也不会这么说。
+
+不过，至少在与不同领域的人交流时，或许我们可以做到一点：不要把数量或“顶级”这类词汇挂在嘴边，用一种过于炫耀的口吻去表达。因为此时此刻坐在你面前的人，对这些数字的理解可能有着完全不同的分量，说不定人家的1篇要比你的好几篇沉重得多。作为倾听者，与其听到数字就立刻进行比较，不如稍微换位思考一下：在这个领域，“1篇”究竟代表着怎样的一个单位。
+
+知道不同领域的标准存在差异，与将这种差异体现在自己的表达方式中，是两码事. 前者大家已经心知肚明，我觉得现在我们稍微需要一点后者。</p></details></div></div>
 <div class="group-header">2026-12-06 · 6 篇</div>
 <div class="post" data-id="best_1989"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/1989" target="_blank" onclick="event.stopPropagation()">现在来读研究生简直是疯了</a></div><div class="post-right"><span class="post-meta">👍 81 &nbsp;|&nbsp; 2026.11.28</span><button class="fav-btn" data-id="best_1989" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_1989" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_1989" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>理论和靠头脑进行的领域，在2027年之内就会被AI全面超越；
 湿实验室（wet lab）、拧螺丝和摆弄机器等实际动手操作的领域，在明年入学的新生毕业时的2032~2033年左右，也会被人形机器人所取代。
