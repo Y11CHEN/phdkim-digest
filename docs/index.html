@@ -42,13 +42,132 @@ body[data-view="toc"] .post.expanded{box-shadow:0 2px 8px rgba(0,0,0,.12)}
 <body data-view="toc">
 <header>
   <h1>phdkim.net 中文精选</h1>
-  <p class="subtitle">最后更新：2026-12-20 02:44 UTC &nbsp;|&nbsp; 共 193 篇</p>
+  <p class="subtitle">最后更新：2026-12-27 03:14 UTC &nbsp;|&nbsp; 共 199 篇</p>
   <div class="tabs">
     <button class="tab active" id="tab-toc" onclick="switchView('toc')">目录</button>
     <button class="tab" id="tab-full" onclick="switchView('full')">全文</button>
     <button class="tab" id="tab-fav" onclick="switchView('fav')">收藏<span id="fav-badge"></span></button>
   </div>
 </header>
+<div class="group-header">2026-12-27 · 6 篇</div>
+<div class="post" data-id="best_2050"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2050" target="_blank" onclick="event.stopPropagation()">给在AI时代纠结是否读研的人们</a></div><div class="post-right"><span class="post-meta">👍 76 &nbsp;|&nbsp; 2026.12.21</span><button class="fav-btn" data-id="best_2050" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2050" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2050" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>最近实在太忙，几乎没怎么睡觉，凭着仅存的精力写了这篇帖子，可能有些语无伦次，先向大家道个歉。
+
+平时听后辈们倾诉各种担忧，自己也萌生了想和大家交流一次想法的念头，于是写下了这篇文章。
+
+首先，我自己当过大约8年的一线开发者，目前在AI研究生院攻读博士学位。之所以想分享这些感悟，是因为我经历了从“没有AI的年代”到“AI普及的今天”的全过程。
+
+我刚开始做开发者的时候，每天早上上班第一件事就是确认框架和库的更新日志，翻看官方文档并逐字翻译，在开发服务器上手动实现并测试每一个函数。即便如此，如果遇到搞不定的问题，还得去Reddit这样的社区发帖求助、翻看别人的帖子、浏览那些整理最新资讯的海外开发者关注列表，然后才能继续工作。
+
+然而不知从什么时候起，LLM出现了，新入职的开发者们开始全盘用LLM写代码。起初觉得他们很不熟练，产出的代码完成度也很低，内存管理一塌糊涂，根本无法很好地映射到现有系统设计模式中，当时甚至在想“怎么会有人用这种东西”。但后来LLM的性能越来越强，到了现在，不会用LLM写代码简直跟“傻子”差不多。
+
+那么，这是否意味着公司不需要开发人员了？不需要开发知识了？答案是否定</p><details><summary>继续阅读...</summary><p>的。无论AI多么出色、高效、准确地生成代码，没有QA（质量保证）的服务是绝对无法上线的。可能会有人反驳说：“现在连QA都有AI代劳了，这还有什么意义？”我认为这种观点完全没有充分考虑到现实的服务环境。这可不是一个人独立开发、随随便便就能上线的小游戏，而是大厂面向数万乃至数万人群提供的服务——难道靠“点一下AI”跑出来错误检测就直接发布吗？抛开准确度不谈，这里面涉及严重的责任问题。说到底，跑AI终究是人在操作，出了问题也是由操作的人来承担责任，这绝不是一个毫无专业知识的人能胜任的工作。
+
+也就是说，过去划分为“开发 -&gt; 调试 -&gt; 部署/运营”的角色，现在虽然可以借助AI这个工具由一个人来搞定，但这个“人”的前提必须是具备一定相关专业熟练度的人。
+
+当然，我们确实不再需要过去那种规模的开发者了。只要具备一定的背景知识，哪怕边用LLM边学习也能把工作推进下去。换句话说，过去那种需要4年制本科或硕士生来干的活，现在降级到大专生也能干了。事实上，我在最后一次身处业界时，看着手下新人的水平简直惨不忍睹。让他们干活倒是都能按时完成，但开会时却根本解释不清楚，连专业术语也听不懂，作为同一个公司的同行，这水平简直让人觉得丢脸。而且在实际调试和代码审查过程中遇到问题去问他们时，他们明明挂着开发者的头衔，却对自己写的功能答不上来，只会把问题抛给AI来获取答案——这种荒唐的场景我见得太多了。
+
+也许有人会说：“只要能把问题解决不就行了吗？”但各位如果是做研究的人，一定懂得权衡（Trade-off）的道理。一个具备专业素养的开发者使用AI，和一个背景知识极度匮乏的开发者使用AI，两者的效率绝对不可能一样。在同等的Token消耗、时间和提问次数下，产出的结果大相径庭（当然，这因领域而异。比如在网页开发这种视觉结果清晰明了的领域，我见过两者的差距有时并不那么明显）。
+
+从雇主的角度来看，如果想要提供可靠、高质量的服务，理所当然应该雇用值得信赖的熟练开发者。只不过，所需的人员规模和结构与过去大不相同了。过去那种庞大的基数将不复存在，高薪将集中在少数负责管理、监督、审查的核心人员手中，而底层则是那些极度依赖AI、拿低薪的“Vibe Coders（氛围程序员）”。
+
+也就是说，虽然入门门槛变低了，但通往金字塔顶端的名额依然有限，这本质上依然是一场竞争。对于那些有野心、自尊心强的人来说，根本没有任何理由停止学习。因为我们不能断言：随着AI性能变强，人类就无事可干了、也无需学习和深造了。
+
+当然，我也完全理解大家对AI带来的社会变革和就业焦虑的担忧。然而，把这种担忧引向“学习和努力无用论”，我是很难苟同的。时代不同了，我们需要学习的方向、深度和广度也随之改变了而已。
+
+接下来，我想从研究者的角度来谈谈。以下内容是我在撰写论文和参与评审时的切身感受。
+
+在座的各位研究人员，大家肯定都有在研究中使用AI的经历，现在也依然在充满热情地使用着它。那么，这样做错了吗？答案显然不可能错。AI不过是一个能够轻松辅助我们进行海量文献检索、构思（Ideation）、方法设计（Method Design）、讨论（Discussion）等工作的工具，它从头到尾无法替代研究者的核心角色。
+
+当然，如果让AI包办所有流程，产出的100篇研究中，或许确实有几篇具备实际出版价值。然而，在这100篇由AI生成的论文中，把真正有价值的研究挑选出来的角色，不正是研究者本人吗？要做到这一点，理所当然需要扎实的背景知识，并且能够对该领域进行专业分析，才能把这些真正有价值的研究找出来。
+
+我在和AI共同推进自己感兴趣的研究时，同样有一半的时间在反驳AI满嘴跑火车的“胡话”。它说话的语气听起来头头是道，但实际上逐字逐句拆开来看，总会发现有些螺丝没拧紧的意见，或者没有考虑到某些特定条件，要么就是为了解决当前问题而采取的临时抱佛脚的权宜之计，再或者是别人早就用过的老掉牙的点子。
+
+真正成问题的是什么呢？就像刚才举的例子，让AI写了100篇论文，却根本不去分辨哪些才真正具有新颖性（Novelty），把这些统统拿去投稿；或者对自己借助AI完成的研究一知半解，却敢署上自己的名字直接拿去投递——我认为这才是真正的问题所在。
+
+简单来说，无论一项研究的新颖性有多好、实验结果有多棒，既然是用你自己的名字署名投稿，却连起码的验证工作都不做（我经常看到很多根本没有能力验证、却把AI的回答直接当作实验结果塞进论文里的现象），这显然是对学术道德的明目张胆的违背。甚至我还见过有些研究明明结果很好，但由于文笔实在太烂，导致核心方法直接被埋没的情况。
+
+我认为，研究者说到底是一群钻研学术、意图为学术界做出贡献的人。无论AI在研究中参与了多少，只要最终的结果真的对学术界有帮助、且内容新颖创新，那就没有任何理由去指摘它。
+
+顺着这个逻辑，现在顶级会议上被接收（Accept）的论文数量大幅增加，这难道不是因为AI这个创新且便利的工具的出现，降低了过去难以攻克的各种研究和高难度问题的解决门槛，从而导致学术界研究者数量增加的必然结果吗？
+
+至于有人说“学术界的权威下降了”？诚然，评审流程（Review Process）和投稿程序确实有很大的改善空间，但正因为我们正处于巨大的转型期，出现混乱也是在所难免的。抛开这些不谈，我这次去悉尼参加了NeurIPS，在现场做了展示，并看完了无数人的海报（Poster）和口头报告（Oral），我并没有觉得研究水平下降了。当然，也许是我见识短浅，但现场确实有很多非常有趣、好玩的研究，有些甚至用完全意想不到的方式解决了问题，或者对那些以前没怎么深究的部分进行了清晰的数学证明，这些对我的学习起到了极大的帮助。
+
+当然，其中也确实有些论文会让人觉得：“这也能被Accept……？”但老实说，在没有AI的年代发表的论文里，不也同样存在这种水分吗？这绝不能成为“学术界因为AI而毁了”的理由。
+
+结论就是：除非开发出能够完全替代人类水平的AI，否则我们根本没必要去操心那些由AI引发的极端问题，而那种级别的AI在未来还有很长一段路要走，甚至可以说是近乎不可能的。我们所需要做的，只是顺应变化、不断学习、寻找新的角色罢了。谁也无法确信AI究竟能发展到什么地步、人类的角色会被替代到什么程度。但是，我们绝没必要根据一个充满不确定性的未来，去否定当下的学习和努力的价值。因为至少在现阶段，AI在判断什么是“有价值的问题”、验证其结果、以及为结果承担责任的整个过程中，依然高度依赖人类的专业性。
+
+各位在做研究时，跟AI对话的过程中，难道会无条件盲从AI提出的意见和研究方向吗？肯定不会。大家一定是逐一审查、分析，证明这个意见是否合理、有没有出错，为了说服其他研究人员才开始执笔写论文的。
+
+我享受这种思考的乐趣。在AI普及的今天，每天都在思考“究竟要做什么研究，才能在我专注的领域内创造出具有突破性、对学术界有实质帮助的新成果”，并且阅读如潮水般涌现的各种最新论文——我觉得现在的状态，比过去在公司里被“Vibe Coding”侵蚀的日子要充实得多、幸福得多。
+
+构思点子、进行设计、开展研究、撰写论文、等待审稿意见，整个过程我都乐在其中。哪怕最后的结果是被拒稿（Reject），但对于我通过严密分析而据理力争的观点，有人能从正面进行逻辑上的反驳、与我展开讨论、并在此过程中互相说服——当那些我曾忽视的盲点和轻易放过的细节被对方指出时，那种“学到新知识”的喜悦感往往更加强烈。这并不是说我的努力成果被全盘否定了，而是说明我还有继续努力的空间，作为一名研究者，我没有任何理由为此感到悲伤。
+
+当然，这个过程肯定会有辛苦、头疼、疲惫的时候——不如说，事实上每天都是如此。正因为连这些过程都能甘之如饴，大家才会选择踏上研究者这条道路吧。
+
+因此，正在纠结是否要读研的各位，我真心希望你们不要仅仅因为别人的经历或某些极端的言论，就在开始之前放弃成为研究者的梦想。因为每个人的追求不同，在相同的过程中感受到的幸福和成就感也千差万别。
+
+分享自己的经历和想法固然是件好事，但我不希望把这些主观体验泛化，变成那种限制他人可能性与选择的断言。说到底，我通过这篇文章最想传达的是：对自己人生和职业生涯的判断，应当基于你自己的价值观，而不是他人的价值观。
+
+（本文是我基于自己在IT产业和AI研究领域亲身经历和切身感受所写下的个人意见，因此在推广到自然科学等其他学科或产业领域时必然存在局限性。同时，我也理解每个人都有基于自身经历和价值观的不同见解，对于与我不同的观点，我同样表示尊重。）</p></details></div></div>
+<div class="post" data-id="best_2044"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2044" target="_blank" onclick="event.stopPropagation()">在这个时代，为什么留学更必要</a></div><div class="post-right"><span class="post-meta">👍 50 &nbsp;|&nbsp; 2026.12.19</span><button class="fav-btn" data-id="best_2044" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2044" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2044" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>我国政治一团糟，连专科毕业的韩俊浩这种家伙都能当部长，全国上下因为赵喜大相关的事情闹得沸沸扬扬，政府却毫无作为。在这样一个国家里，拼命努力工作到底有什么意义？这是一个金汤匙永远是金汤匙的国家。
+年轻人拼死拼活工作却找不到工作、结不起婚、痴迷于视频博主和健身狂热的国家。
+以前出国留学是为了学到知识后回国，而现在出国留学是为了不再回来。
+祝这里准备留学的人们加油。</p></div></div>
+<div class="post" data-id="best_2045"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2045" target="_blank" onclick="event.stopPropagation()">别搞科研了，有那时间不如好好管理外貌、多睡觉。</a></div><div class="post-right"><span class="post-meta">👍 44 &nbsp;|&nbsp; 2026.12.19</span><button class="fav-btn" data-id="best_2045" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2045" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2045" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>你今天付出血汗、努力6个月才能取得的成果，
+6个月后即将发布的AI模型可能只需一天就能完成。
+那么最理想的行为是：在接下来的6个月里做好自我管理、锻炼身体、多结交朋友，然后在那个模型发布的当天，在电脑前坐上一天就行了。
+
+---
+
+几天前，伯克利大学发生了一件令人震惊的事：
+有一名博士生或博后，花了6个月到1年的时间，在不使用AI的情况下解出了一道数学题。
+然而，另一位教授（在不知道该学生已经解出此题的情况下）独立让 GPT Astra 去解这道题，结果仅用了一两天就解出来了。
+解出这道题的教授找那个学生商讨优先权（First-author/Priority）相关的事宜，导致该学生彻底崩溃。
+
+---
+
+既然世界变了，研究方式也必须改变。
+大家都好好睡觉、尽情玩耍吧。
+再想像以前那样通过拼命努力来学习和做研究，已经无法再为就业或职业发展提供保障了。</p></div></div>
+<div class="post" data-id="best_2049"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2049" target="_blank" onclick="event.stopPropagation()">下周打算和教授去玩密室逃脱。</a></div><div class="post-right"><span class="post-meta">👍 37 &nbsp;|&nbsp; 2026.12.21</span><button class="fav-btn" data-id="best_2049" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2049" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2049" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>我打算和教授以及另外2名研究生，一共3个男生去玩密室逃脱（Room Escape）。
+请问大家有没有推荐的适合去玩密室逃脱的地方（最好在首尔），非常感谢！</p></div></div>
+<div class="post" data-id="best_2054"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2054" target="_blank" onclick="event.stopPropagation()">听说你要来了啊</a></div><div class="post-right"><span class="post-meta">👍 33 &nbsp;|&nbsp; 2026.12.22</span><button class="fav-btn" data-id="best_2054" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2054" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2054" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>notFound
+听说你要来，
+我都帮你把实验室的工位腾出来了，还专门买了键帽让你自己折腾键盘，
+连32英寸曲面显示器和实验室统一队服我都订好了。
+怎么突然说要去别的实验室？
+那个实验室可是让学生给教授办公室搞大扫除的啊！
+我这边从来不让学生干这种活，早上只要在实验室待着就行，其余时间大家想干嘛就干嘛，管理很自由，
+组会也都是直接用Zoom开的！！
+你到底为什么要选那个“魔鬼”实验室啊ㅠ
+而且我们给的人工费还要稍微多一点呢……</p></div></div>
+<div class="post" data-id="best_2052"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2052" target="_blank" onclick="event.stopPropagation()">国内SPK（首尔大学、浦项科技大学、韩国科学技术院）来美国大厂实习的传闻全都是假的</a></div><div class="post-right"><span class="post-meta">👍 23 &nbsp;|&nbsp; 2026.12.20</span><button class="fav-btn" data-id="best_2052" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2052" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2052" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>首先，发帖人自己都不知道自己在说什么。
+
+所谓的“美国大厂实习”，通常是指博士资格考（Qualifying Exam）结束后的3、4年级、距离毕业还有2年左右的博士生，公司在暑假期间进行为期3个月的招聘，提供一起研究或工作的机会。
+
+名义上叫实习，但美国的规模很大，除了提供住房补贴外，折合人民币月薪妥妥能给到一千万韩元。也就是说，工作三个月能攒下三千万韩元，不过大部分大厂都在加州，而且生活费实在太高，通常也攒不下什么钱。
+
+抛开这些不谈，这上面（博士金博士网）说什么“从SPK（首尔大、韩国科科大、浦项工大）杀入美国大厂实习”的鬼话，感觉发帖人根本不知道自己在胡说八道什么。
+
+估计说的是在韩国国内的大厂分公司通过Analyst之类的面试吧，但国内大厂的韩国分公司主要是做市场营销的，工作内容完全不同。
+
+现在美国的高学历就业难已经蔓延到了美国公民和永久居民（绿卡持有者）身上，情况非常严峻。为了保护本国国民，美国政府毫不夸张地几乎每月都在出台保护本国国民就业的法律。（这些法律有的得到了实际执行，有的则是特朗普签署的行政命令。）
+
+现在本来就不用说了，当地哈佛、斯坦福的博士生，以及UC伯克利、</p><details><summary>继续阅读...</summary><p>UCLA等众多名校的博士生也都正饱受就业难的折磨。
+
+就目前的美国形势而言，无论在国内外，根本不可能存在把韩国SPK的学生挖去美国大厂实习的结构。
+
+而且，美国根本不知道SPK是什么东西。
+
+我在美国生活过，一直在工业界工作，从来没见过把韩国SPK的博士生直接接到美国去参加暑期实习的情况。
+
+估计，那只是在网上做点别的什么。比如，仅仅是在网上加入大使（Ambassador）项目帮公司宣传，被公司当成免费劳动力（无薪），或者搞一些乱七八糟的其他事情。
+
+在美国，所谓的实习是指5月中旬到8月下旬的Summer Internship（暑期实习）。请记住这一点。
+
+这才是号称必须做好1000:1竞争准备、只录用极少数人的“正牌”实习。
+
+所以，要吹牛的话也请打好草稿再吹。</p></details></div></div>
 <div class="group-header">2026-12-20 · 7 篇</div>
 <div class="post" data-id="best_2036"><div class="post-header" onclick="toggleAccordion(this.closest('.post'))"><div class="post-title"><a href="https://phdkim.net/board/best/2036" target="_blank" onclick="event.stopPropagation()">我认为硕博导师（教授）学位的价值和地位将会进一步提升。</a></div><div class="post-right"><span class="post-meta">👍 49 &nbsp;|&nbsp; 2026.12.15</span><button class="fav-btn" data-id="best_2036" onclick="event.stopPropagation();toggleFav(this)" title="收藏">☆</button><button class="del-btn" data-id="best_2036" onclick="event.stopPropagation();startDelete(this)" title="隐藏">✕</button><span class="del-confirm" data-id="best_2036" style="display:none">隐藏？<button onclick="event.stopPropagation();doHide(this.parentNode)">是</button><button onclick="event.stopPropagation();cancelDelete(this.parentNode)">否</button></span></div></div><div class="post-body"><p>大家好，我是崇实大学AI软件学部大二在读的男生。去年退伍后，今年回到学校重新适应，对自己的职业规划思考了很久，也到处打听、向前辈们请教了很多问题。其实我从大一的时候起，就一直盘算着要读研究生。今年开始，随着AI的急剧发展，我针对这个方向的未来进行了长期的思考。
 
